@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GreenUp — Grupo estudiantil del Tec de Monterrey comprometido con la concientización ambiental, el impulso económico local y la preservación cultural en Villa del Carbón.">
+  <title>GreenUp — Sembrando Cambio</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="main-nav">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">🌱</span>
+        GreenUp
+      </a>
+
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link active">Inicio</a>
+        <a href="nosotros.html" class="navbar__link">Nosotros</a>
+        <a href="voluntariado.html" class="navbar__link">Voluntariado</a>
+        <a href="bazares.html" class="navbar__link">Bazares</a>
+        <a href="contacto.html" class="navbar__cta">Únete</a>
+      </div>
+
+      <button class="navbar__hamburger" id="nav-hamburger" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="assets/hero-bg.png" alt="Paisaje verde de Villa del Carbón" loading="eager">
+    </div>
+    <div class="hero__overlay"></div>
+
+    <!-- Floating leaves -->
+    <span class="hero__leaf" aria-hidden="true">🍃</span>
+    <span class="hero__leaf" aria-hidden="true">🍂</span>
+    <span class="hero__leaf" aria-hidden="true">🌿</span>
+    <span class="hero__leaf" aria-hidden="true">🍃</span>
+
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="hero__badge-dot"></span>
+        Tec de Monterrey · Campus Estado de México
+      </div>
+
+      <h1 class="hero__title reveal">
+        Sembramos <span>Cambio</span>,<br>
+        Cosechamos <span>Futuro</span>
+      </h1>
+
+      <p class="hero__subtitle reveal">
+        Somos un grupo estudiantil que une la concientización ambiental, el impulso económico local
+        y la preservación cultural en Villa del Carbón.
+      </p>
+
+      <div class="hero__buttons reveal">
+        <a href="contacto.html" class="btn btn--primary btn--lg">Únete a GreenUp</a>
+        <a href="nosotros.html" class="btn btn--secondary btn--lg">Conoce Más</a>
+      </div>
+    </div>
+
+    <a href="#mision" class="hero__scroll" aria-label="Desplazar hacia abajo">↓</a>
+  </section>
+
+
+  <!-- ========== MISIÓN ========== -->
+  <section class="section mission" id="mision">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__subtitle">Nuestra Misión</span>
+        <h2 class="section__title">Tres Pilares de <span class="text-gradient">Impacto</span></h2>
+        <p class="section__description">
+          Trabajamos en conjunto con la comunidad de Villa del Carbón para generar un cambio integral y sostenible.
+        </p>
+      </div>
+
+      <div class="mission__grid stagger-children">
+        <div class="icon-card">
+          <div class="icon-card__icon">🌍</div>
+          <h3 class="icon-card__title">Concientización Ambiental</h3>
+          <p class="icon-card__text">
+            Fomentamos la cultura ambiental a través de talleres, jornadas de reforestación,
+            compostaje y educación ecológica tanto en el Tec como en la comunidad.</p>
+        </div>
+
+        <div class="icon-card">
+          <div class="icon-card__icon">🍯</div>
+          <h3 class="icon-card__title">Impulso Económico</h3>
+          <p class="icon-card__text">
+            Facilitamos el comercio de productos locales como miel y cacao, conectando a productores
+            de Villa del Carbón con nuevos mercados a través de bazares y eventos.</p>
+        </div>
+
+        <div class="icon-card">
+          <div class="icon-card__icon">🗣️</div>
+          <h3 class="icon-card__title">Preservación Cultural</h3>
+          <p class="icon-card__text">
+            Apoyamos el rescate y difusión de la lengua Otomí, tradiciones y saberes ancestrales
+            de las comunidades indígenas de la región.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== IMPACTO ========== -->
+  <section class="section section--dark impact" id="impacto">
+    <div class="impact__bg-pattern"></div>
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__subtitle">Impacto Real</span>
+        <h2 class="section__title" style="color:#fff">Nuestros Números Hablan</h2>
+      </div>
+
+      <div class="impact__grid reveal">
+        <div class="impact__item">
+          <div class="impact__number" data-counter="350" data-suffix="+">0</div>
+          <div class="impact__label">Voluntarios</div>
+        </div>
+        <div class="impact__item">
+          <div class="impact__number" data-counter="1200" data-suffix="+">0</div>
+          <div class="impact__label">Horas de Servicio</div>
+        </div>
+        <div class="impact__item">
+          <div class="impact__number" data-counter="15">0</div>
+          <div class="impact__label">Familias Beneficiadas</div>
+        </div>
+        <div class="impact__item">
+          <div class="impact__number" data-counter="8">0</div>
+          <div class="impact__label">Bazares Realizados</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== EVENTOS ========== -->
+  <section class="section" id="eventos">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__subtitle">Agenda</span>
+        <h2 class="section__title">Próximos <span class="text-gradient">Eventos</span></h2>
+        <p class="section__description">
+          Participa en nuestras actividades y sé parte del cambio.
+        </p>
+      </div>
+
+      <div class="events__scroll reveal">
+        <!-- Event 1 -->
+        <div class="card events__card">
+          <div class="card__body">
+            <span class="card__tag">Voluntariado</span>
+            <div class="events__card-date">
+              <span class="events__card-date-icon">📅</span>
+              5 de Abril, 2026
+            </div>
+            <h4 class="card__title">Jornada de Reforestación</h4>
+            <p class="card__text">
+              Acompáñanos a sembrar árboles nativos en los terrenos de familias productoras en Villa del Carbón.
+              Incluye transporte y alimentación.
+            </p>
+          </div>
+          <div class="card__footer">
+            <span class="badge badge--green">🌳 20 lugares</span>
+            <a href="voluntariado.html" class="btn btn--outline-green btn--sm">Inscríbete</a>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="card events__card">
+          <div class="card__body">
+            <span class="card__tag">Bazar</span>
+            <div class="events__card-date">
+              <span class="events__card-date-icon">📅</span>
+              18 de Abril, 2026
+            </div>
+            <h4 class="card__title">Bazar de Primavera</h4>
+            <p class="card__text">
+              Productos locales de Villa del Carbón, suculentas del invernadero del campus y artesanías.
+              ¡Apoya a los productores!
+            </p>
+          </div>
+          <div class="card__footer">
+            <span class="badge badge--gold">🛍️ Explanada central</span>
+            <a href="bazares.html" class="btn btn--outline-green btn--sm">Ver más</a>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="card events__card">
+          <div class="card__body">
+            <span class="card__tag">Taller</span>
+            <div class="events__card-date">
+              <span class="events__card-date-icon">📅</span>
+              25 de Abril, 2026
+            </div>
+            <h4 class="card__title">Taller de Composta</h4>
+            <p class="card__text">
+              Aprende a crear tu propia composta casera con materiales orgánicos. Taller práctico
+              abierto a toda la comunidad estudiantil.
+            </p>
+          </div>
+          <div class="card__footer">
+            <span class="badge badge--earth">♻️ Invernadero</span>
+            <a href="voluntariado.html" class="btn btn--outline-green btn--sm">Registrarme</a>
+          </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="card events__card">
+          <div class="card__body">
+            <span class="card__tag">Cultural</span>
+            <div class="events__card-date">
+              <span class="events__card-date-icon">📅</span>
+              10 de Mayo, 2026
+            </div>
+            <h4 class="card__title">Día de la Lengua Otomí</h4>
+            <p class="card__text">
+              Conversatorio y taller introductorio de lengua Otomí con hablantes nativos de Villa del Carbón.
+              Una experiencia única de conexión cultural.
+            </p>
+          </div>
+          <div class="card__footer">
+            <span class="badge badge--green">🗣️ Aula magna</span>
+            <a href="contacto.html" class="btn btn--outline-green btn--sm">Más info</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== TESTIMONIOS ========== -->
+  <section class="section section--alt" id="testimonios">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__subtitle">Testimonios</span>
+        <h2 class="section__title">Lo Que Dicen Nuestros <span class="text-gradient">Voluntarios</span></h2>
+      </div>
+
+      <div class="testimonials__carousel reveal">
+        <div class="testimonials__track">
+          <div class="testimonials__slide">
+            <div class="testimonials__quote">
+              <div class="testimonials__icon">"</div>
+              <p class="testimonials__text">
+                Mi experiencia en Villa del Carbón me cambió la perspectiva por completo.
+                No solo obtuve horas de servicio, sino que conecté con personas increíbles
+                y aprendí el verdadero significado de comunidad.
+              </p>
+              <p class="testimonials__author">María Fernanda López</p>
+              <p class="testimonials__role">Estudiante de Ingeniería Ambiental, 6to semestre</p>
+            </div>
+          </div>
+
+          <div class="testimonials__slide">
+            <div class="testimonials__quote">
+              <div class="testimonials__icon">"</div>
+              <p class="testimonials__text">
+                Los bazares son una forma increíble de apoyar a los productores locales.
+                La miel de Villa del Carbón es de otro nivel, y saber que tu compra
+                hace la diferencia es lo mejor.
+              </p>
+              <p class="testimonials__author">Carlos Ramírez</p>
+              <p class="testimonials__role">Estudiante de Negocios, 4to semestre</p>
+            </div>
+          </div>
+
+          <div class="testimonials__slide">
+            <div class="testimonials__quote">
+              <div class="testimonials__icon">"</div>
+              <p class="testimonials__text">
+                Aprender sobre la lengua Otomí y las tradiciones de la comunidad fue
+                algo que no esperaba de un grupo estudiantil. GreenUp va más allá
+                de lo ambiental — es un proyecto con alma.
+              </p>
+              <p class="testimonials__author">Ana Sofía Mendoza</p>
+              <p class="testimonials__role">Estudiante de Relaciones Internacionales, 5to semestre</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials__controls">
+          <button class="testimonials__btn" id="testimonial-prev" aria-label="Anterior">←</button>
+          <div class="testimonials__dots">
+            <button class="testimonials__dot active" aria-label="Testimonio 1"></button>
+            <button class="testimonials__dot" aria-label="Testimonio 2"></button>
+            <button class="testimonials__dot" aria-label="Testimonio 3"></button>
+          </div>
+          <button class="testimonials__btn" id="testimonial-next" aria-label="Siguiente">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== CTA FINAL ========== -->
+  <section class="section cta-section" id="cta">
+    <div class="container">
+      <div class="cta-section__inner reveal-scale">
+        <div class="cta-section__content">
+          <h2 class="cta-section__title">¿Listo para Sembrar Cambio?</h2>
+          <p class="cta-section__text">
+            Únete a nuestro equipo de voluntarios y se parte de un movimiento que transforma comunidades,
+            protege el medio ambiente y preserva culturas.
+          </p>
+          <div class="hero__buttons">
+            <a href="contacto.html" class="btn btn--accent btn--lg">Quiero Unirme</a>
+            <a href="voluntariado.html" class="btn btn--secondary btn--lg">Explorar Voluntariado</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span class="footer__logo-icon">🌱</span>
+            GreenUp
+          </a>
+          <p class="footer__brand-text">
+            Grupo estudiantil del Tecnológico de Monterrey, Campus Estado de México.
+            Comprometidos con el cambio ambiental, económico y cultural en Villa del Carbón.
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="footer__social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Navegación</h4>
+          <a href="index.html" class="footer__link">Inicio</a>
+          <a href="nosotros.html" class="footer__link">Nosotros</a>
+          <a href="voluntariado.html" class="footer__link">Voluntariado</a>
+          <a href="bazares.html" class="footer__link">Bazares</a>
+          <a href="contacto.html" class="footer__link">Contacto</a>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Actividades</h4>
+          <a href="voluntariado.html" class="footer__link">Paseos a Villa del Carbón</a>
+          <a href="bazares.html" class="footer__link">Próximos Bazares</a>
+          <a href="voluntariado.html" class="footer__link">Talleres</a>
+          <a href="contacto.html" class="footer__link">Servicio Social</a>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Contacto</h4>
+          <a href="mailto:greenup@tec.mx" class="footer__link">greenup@tec.mx</a>
+          <a href="#" class="footer__link">@greenup_tec</a>
+          <a href="#" class="footer__link">Campus EdoMex</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 GreenUp · Tec de Monterrey, Campus Estado de México</p>
+        <p>Hecho con 💚 por estudiantes comprometidos</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

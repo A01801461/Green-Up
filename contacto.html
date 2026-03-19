@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Únete a GreenUp. Contáctanos para participar como voluntario, vender en nuestros bazares o conocer más sobre nuestras actividades.">
+  <title>Contacto — GreenUp</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar scrolled" id="main-nav">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">🌱</span>
+        GreenUp
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link">Inicio</a>
+        <a href="nosotros.html" class="navbar__link">Nosotros</a>
+        <a href="voluntariado.html" class="navbar__link">Voluntariado</a>
+        <a href="bazares.html" class="navbar__link">Bazares</a>
+        <a href="contacto.html" class="navbar__cta">Únete</a>
+      </div>
+      <button class="navbar__hamburger" id="nav-hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero" style="background-image: url('assets/hero-bg.png')">
+    <div class="page-hero__content">
+      <span class="section__subtitle" style="color: var(--gold-400);">Conecta</span>
+      <h1 class="page-hero__title">Únete a GreenUp</h1>
+      <p class="page-hero__description">
+        ¿Quieres ser voluntario, participar en un bazar o simplemente saber más?
+        Estamos aquí para ti. Llena el formulario o contáctanos directamente.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ========== CONTACTO GRID ========== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="contact__grid">
+
+        <!-- FORMULARIO -->
+        <div class="contact-form-card reveal-left">
+          <h2 class="contact-form-card__title">Regístrate como Voluntario</h2>
+          <p class="contact-form-card__subtitle">Llena el formulario y nos pondremos en contacto contigo.</p>
+
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="nombre">Nombre completo</label>
+                <input class="form-input" type="text" id="nombre" placeholder="Tu nombre" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="matricula">Matrícula</label>
+                <input class="form-input" type="text" id="matricula" placeholder="A01XXXXXX">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Correo electrónico</label>
+              <input class="form-input" type="email" id="email" placeholder="tu.correo@tec.mx" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="carrera">Carrera</label>
+                <select class="form-select" id="carrera">
+                  <option value="">Selecciona tu carrera</option>
+                  <option>Ingeniería Ambiental</option>
+                  <option>Ingeniería en Desarrollo Sustentable</option>
+                  <option>Relaciones Internacionales</option>
+                  <option>Negocios</option>
+                  <option>Mercadotecnia</option>
+                  <option>Ingeniería Industrial</option>
+                  <option>Derecho</option>
+                  <option>Otra</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="semestre">Semestre</label>
+                <select class="form-select" id="semestre">
+                  <option value="">Selecciona</option>
+                  <option>1er semestre</option>
+                  <option>2do semestre</option>
+                  <option>3er semestre</option>
+                  <option>4to semestre</option>
+                  <option>5to semestre</option>
+                  <option>6to semestre</option>
+                  <option>7mo semestre</option>
+                  <option>8vo semestre</option>
+                  <option>9no semestre</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="interes">¿En qué te gustaría participar?</label>
+              <select class="form-select" id="interes">
+                <option value="">Selecciona una opción</option>
+                <option>Voluntariado en Villa del Carbón</option>
+                <option>Ayudar en bazares</option>
+                <option>Ambas actividades</option>
+                <option>Otro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="motivacion">¿Por qué te gustaría unirte a GreenUp?</label>
+              <textarea class="form-textarea" id="motivacion" placeholder="Cuéntanos un poco sobre tu motivación..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg" style="width:100%;">Enviar Solicitud</button>
+          </form>
+
+          <!-- Success state -->
+          <div class="form-submit-success" id="form-success">
+            <div class="form-submit-success__icon">🎉</div>
+            <h3 class="form-submit-success__title">¡Solicitud Enviada!</h3>
+            <p class="form-submit-success__text">
+              Gracias por tu interés en GreenUp. Te contactaremos pronto
+              al correo que proporcionaste con los siguientes pasos.
+            </p>
+          </div>
+        </div>
+
+
+        <!-- INFORMACIÓN -->
+        <div class="contact-info reveal-right">
+          <div class="info-card">
+            <div class="info-card__icon">📧</div>
+            <div>
+              <h3 class="info-card__title">Correo Electrónico</h3>
+              <p class="info-card__text">Para consultas generales o alianzas</p>
+              <a href="mailto:greenup@tec.mx" class="info-card__link">greenup@tec.mx</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__icon">📱</div>
+            <div>
+              <h3 class="info-card__title">Instagram</h3>
+              <p class="info-card__text">Síguenos para novedades y fotos de eventos</p>
+              <a href="#" class="info-card__link">@greenup_tec</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__icon">💬</div>
+            <div>
+              <h3 class="info-card__title">WhatsApp</h3>
+              <p class="info-card__text">Grupo de voluntarios y actualizaciones rápidas</p>
+              <a href="#" class="info-card__link">Unirme al grupo</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__icon">📍</div>
+            <div>
+              <h3 class="info-card__title">Ubicación</h3>
+              <p class="info-card__text">
+                Tecnológico de Monterrey<br>
+                Campus Estado de México<br>
+                Carretera Lago de Guadalupe Km. 3.5<br>
+                Atizapán de Zaragoza, EdoMex
+              </p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__icon">🕐</div>
+            <div>
+              <h3 class="info-card__title">Horario de Atención</h3>
+              <p class="info-card__text">
+                Lunes a Viernes: 10:00 — 18:00<br>
+                Oficina: Edificio de Vida Estudiantil
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== MAPA ========== -->
+  <section class="section section--alt map-section" id="mapa">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__subtitle">Encuéntranos</span>
+        <h2 class="section__title">Nuestra <span class="text-gradient">Ubicación</span></h2>
+      </div>
+
+      <div class="map-placeholder reveal">
+        <div class="map-placeholder__icon">🗺️</div>
+        <p class="map-placeholder__text">Campus Estado de México</p>
+        <p class="map-placeholder__subtext">Tec de Monterrey · Atizapán de Zaragoza</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== REDES SOCIALES CTA ========== -->
+  <section class="section" id="redes">
+    <div class="container">
+      <div class="social-cta reveal">
+        <div class="section__header">
+          <span class="section__subtitle">Conéctate</span>
+          <h2 class="section__title">Síguenos en <span class="text-gradient">Redes</span></h2>
+          <p class="section__description">
+            Mantente al día con nuestras actividades, eventos y todo lo que sucede en GreenUp.
+          </p>
+        </div>
+
+        <div class="social-cta__links">
+          <a href="#" class="social-cta__link">
+            <div class="social-cta__icon social-cta__icon--instagram">📷</div>
+            <span class="social-cta__label">Instagram</span>
+          </a>
+          <a href="#" class="social-cta__link">
+            <div class="social-cta__icon social-cta__icon--whatsapp">💬</div>
+            <span class="social-cta__label">WhatsApp</span>
+          </a>
+          <a href="mailto:greenup@tec.mx" class="social-cta__link">
+            <div class="social-cta__icon social-cta__icon--email">📧</div>
+            <span class="social-cta__label">Email</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span class="footer__logo-icon">🌱</span>
+            GreenUp
+          </a>
+          <p class="footer__brand-text">
+            Grupo estudiantil del Tecnológico de Monterrey, Campus Estado de México.
+            Comprometidos con el cambio ambiental, económico y cultural en Villa del Carbón.
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="footer__social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navegación</h4>
+          <a href="index.html" class="footer__link">Inicio</a>
+          <a href="nosotros.html" class="footer__link">Nosotros</a>
+          <a href="voluntariado.html" class="footer__link">Voluntariado</a>
+          <a href="bazares.html" class="footer__link">Bazares</a>
+          <a href="contacto.html" class="footer__link">Contacto</a>
+        </div>
+        <div>
+          <h4 class="footer__heading">Actividades</h4>
+          <a href="voluntariado.html" class="footer__link">Paseos a Villa del Carbón</a>
+          <a href="bazares.html" class="footer__link">Próximos Bazares</a>
+          <a href="voluntariado.html" class="footer__link">Talleres</a>
+          <a href="contacto.html" class="footer__link">Servicio Social</a>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contacto</h4>
+          <a href="mailto:greenup@tec.mx" class="footer__link">greenup@tec.mx</a>
+          <a href="#" class="footer__link">@greenup_tec</a>
+          <a href="#" class="footer__link">Campus EdoMex</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 GreenUp · Tec de Monterrey, Campus Estado de México</p>
+        <p>Hecho con 💚 por estudiantes comprometidos</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Mock form submission
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.style.display = 'none';
+      document.getElementById('form-success').classList.add('show');
+    });
+  </script>
+</body>
+</html>

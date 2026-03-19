@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre los bazares de GreenUp. Productos locales de Villa del Carbón: miel, cacao, suculentas y cactus. Apoya a productores y al medio ambiente.">
+  <title>Bazares — GreenUp</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/bazares.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar scrolled" id="main-nav">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">🌱</span>
+        GreenUp
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link">Inicio</a>
+        <a href="nosotros.html" class="navbar__link">Nosotros</a>
+        <a href="voluntariado.html" class="navbar__link">Voluntariado</a>
+        <a href="bazares.html" class="navbar__link active">Bazares</a>
+        <a href="contacto.html" class="navbar__cta">Únete</a>
+      </div>
+      <button class="navbar__hamburger" id="nav-hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero" style="background-image: url('assets/bazares-hero.png')">
+    <div class="page-hero__content">
+      <span class="section__subtitle" style="color: var(--gold-400);">Mercado Local</span>
+      <h1 class="page-hero__title">Bazares GreenUp</h1>
+      <p class="page-hero__description">
+        Un espacio donde el consumo consciente se encuentra con la riqueza cultural
+        y los productos artesanales de Villa del Carbón.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ========== CONCEPTO ========== -->
+  <section class="section" id="concepto">
+    <div class="container">
+      <div class="concept reveal">
+        <div class="concept__image">
+          <img src="assets/bazares-hero.png" alt="Bazar GreenUp con productos locales">
+        </div>
+        <div class="concept__text">
+          <span class="section__subtitle">Nuestro Concepto</span>
+          <h2>Comercio Justo,<br><span class="text-gradient">Impacto Real</span></h2>
+          <p>
+            Nuestros bazares son eventos organizados dentro del campus del Tec de Monterrey
+            donde reunimos a productores y artesanos de Villa del Carbón para que vendan
+            directamente sus productos a la comunidad estudiantil.
+          </p>
+          <p>
+            Además, vendemos suculentas y cactus cultivados en el invernadero del campus.
+            Una parte de las ventas se destina a financiar las actividades de GreenUp,
+            permitiéndonos ser cada vez más independientes.
+          </p>
+          <div class="concept__highlights">
+            <span class="badge badge--green">🤝 Comercio Justo</span>
+            <span class="badge badge--gold">🌿 Productos Orgánicos</span>
+            <span class="badge badge--earth">🏡 Hecho a Mano</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== PRODUCTOS ========== -->
+  <section class="section section--alt" id="productos">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__subtitle">Catálogo</span>
+        <h2 class="section__title">Productos <span class="text-gradient">Destacados</span></h2>
+        <p class="section__description">
+          Descubre lo mejor que Villa del Carbón y nuestro invernadero tienen para ofrecerte.
+        </p>
+      </div>
+
+      <div class="products__filter reveal">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="alimentos">Alimentos</button>
+        <button class="filter-btn" data-filter="plantas">Plantas</button>
+        <button class="filter-btn" data-filter="artesanias">Artesanías</button>
+      </div>
+
+      <div class="products__grid stagger-children" id="products-grid">
+        <div class="product-card" data-category="alimentos">
+          <div class="product-card__image">🍯</div>
+          <div class="product-card__body">
+            <span class="product-card__origin">Villa del Carbón</span>
+            <h3 class="product-card__title">Miel de Abeja Artesanal</h3>
+            <p class="product-card__text">
+              Miel 100% natural producida por apicultores locales de Villa del Carbón.
+              Disponible en presentaciones de 250ml y 500ml. Sin aditivos ni conservadores.
+            </p>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="alimentos">
+          <div class="product-card__image">🍫</div>
+          <div class="product-card__body">
+            <span class="product-card__origin">Villa del Carbón</span>
+            <h3 class="product-card__title">Cacao y Chocolate Artesanal</h3>
+            <p class="product-card__text">
+              Cacao procesado de manera tradicional por familias productoras.
+              Tabletas de chocolate oscuro, chocolate de mesa y cacao en polvo.
+            </p>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="plantas">
+          <div class="product-card__image">🌵</div>
+          <div class="product-card__body">
+            <span class="product-card__origin">Invernadero Campus</span>
+            <h3 class="product-card__title">Suculentas & Cactus</h3>
+            <p class="product-card__text">
+              Plantas cultivadas en el invernadero del campus Estado de México.
+              Más de 15 variedades disponibles. Perfectas para decorar tu cuarto o escritorio.
+            </p>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="artesanias">
+          <div class="product-card__image">🧶</div>
+          <div class="product-card__body">
+            <span class="product-card__origin">Villa del Carbón</span>
+            <h3 class="product-card__title">Artesanías Textiles</h3>
+            <p class="product-card__text">
+              Bordados, tejidos y textiles hechos a mano por artesanas de la comunidad.
+              Cada pieza cuenta una historia y preserva las técnicas ancestrales Otomí.
+            </p>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="alimentos">
+          <div class="product-card__image">🫚</div>
+          <div class="product-card__body">
+            <span class="product-card__origin">Villa del Carbón</span>
+            <h3 class="product-card__title">Productos Herbolarios</h3>
+            <p class="product-card__text">
+              Tés, infusiones y productos medicinales a base de hierbas cultivadas
+              orgánicamente. Recetas tradicionales con ingredientes locales.
+            </p>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="plantas">
+          <div class="product-card__image">🌻</div>
+          <div class="product-card__body">
+            <span class="product-card__origin">Invernadero Campus</span>
+            <h3 class="product-card__title">Macetas Ecológicas</h3>
+            <p class="product-card__text">
+              Macetas decorativas fabricadas con materiales reciclados y biodegradables.
+              El complemento perfecto para tu suculenta favorita.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== PRÓXIMOS BAZARES ========== -->
+  <section class="section" id="proximos">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__subtitle">Calendario</span>
+        <h2 class="section__title">Próximos <span class="text-gradient">Bazares</span></h2>
+      </div>
+
+      <div class="bazaar-events__grid stagger-children">
+        <div class="bazaar-event-card">
+          <span class="bazaar-event-card__date">📅 18 de Abril, 2026</span>
+          <h3 class="bazaar-event-card__title">Bazar de Primavera</h3>
+          <p class="bazaar-event-card__location">📍 Explanada Central, Campus EdoMex</p>
+          <p style="font-size: var(--fs-sm); color: var(--color-text-light); margin-bottom: var(--space-md);">
+            Nuestro evento estrella del semestre. Más de 10 productores de Villa del Carbón,
+            suculentas del invernadero, y actividades de concientización ambiental.
+          </p>
+          <div class="bazaar-event-card__details">
+            <span class="badge badge--green">🕐 10:00 - 16:00</span>
+            <span class="badge badge--gold">🛍️ +10 Vendedores</span>
+            <span class="badge badge--earth">🎵 Música en Vivo</span>
+          </div>
+        </div>
+
+        <div class="bazaar-event-card">
+          <span class="bazaar-event-card__date">📅 9 de Mayo, 2026</span>
+          <h3 class="bazaar-event-card__title">Bazar del Día de las Madres</h3>
+          <p class="bazaar-event-card__location">📍 Jardín Principal, Campus EdoMex</p>
+          <p style="font-size: var(--fs-sm); color: var(--color-text-light); margin-bottom: var(--space-md);">
+            Edición especial con arreglos de suculentas para regalar, canastas artesanales
+            con miel y chocolate, y talleres de creación de regalos ecológicos.
+          </p>
+          <div class="bazaar-event-card__details">
+            <span class="badge badge--green">🕐 11:00 - 17:00</span>
+            <span class="badge badge--gold">🎁 Edición Especial</span>
+          </div>
+        </div>
+
+        <div class="bazaar-event-card">
+          <span class="bazaar-event-card__date">📅 30 de Mayo, 2026</span>
+          <h3 class="bazaar-event-card__title">Bazar de Cierre de Semestre</h3>
+          <p class="bazaar-event-card__location">📍 Explanada Central, Campus EdoMex</p>
+          <p style="font-size: var(--fs-sm); color: var(--color-text-light); margin-bottom: var(--space-md);">
+            Último bazar del semestre con precios especiales, rifa ecológica y la
+            presentación de resultados de impacto del semestre.
+          </p>
+          <div class="bazaar-event-card__details">
+            <span class="badge badge--green">🕐 10:00 - 18:00</span>
+            <span class="badge badge--gold">📊 Informe de Impacto</span>
+            <span class="badge badge--earth">🎲 Rifa Ecológica</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== PARA EMPRESAS ========== -->
+  <section class="section section--alt" id="vendedores">
+    <div class="container">
+      <div class="vendor-info reveal">
+        <div>
+          <span class="section__subtitle">Participación</span>
+          <h2 class="section__title">¿Eres Productor o <span class="text-gradient">Artesano</span>?</h2>
+          <p style="color: var(--color-text-light); margin-bottom: var(--space-2xl); font-size: var(--fs-md);">
+            Si tienes un negocio local en Villa del Carbón o alrededores y quieres
+            participar en nuestros bazares, el proceso es muy sencillo:
+          </p>
+
+          <div class="vendor-info__steps">
+            <div class="vendor-step">
+              <div class="vendor-step__number">1</div>
+              <div>
+                <h4 class="vendor-step__title">Contáctanos</h4>
+                <p class="vendor-step__text">
+                  Escríbenos por correo o redes sociales contándonos sobre tus productos.
+                </p>
+              </div>
+            </div>
+
+            <div class="vendor-step">
+              <div class="vendor-step__number">2</div>
+              <div>
+                <h4 class="vendor-step__title">Revisión</h4>
+                <p class="vendor-step__text">
+                  Verificamos que los productos cumplan con criterios de sustentabilidad y comercio justo.
+                </p>
+              </div>
+            </div>
+
+            <div class="vendor-step">
+              <div class="vendor-step__number">3</div>
+              <div>
+                <h4 class="vendor-step__title">Confirmación</h4>
+                <p class="vendor-step__text">
+                  Te asignamos un espacio en el próximo bazar y coordinamos la logística.
+                </p>
+              </div>
+            </div>
+
+            <div class="vendor-step">
+              <div class="vendor-step__number">4</div>
+              <div>
+                <h4 class="vendor-step__title">¡A vender!</h4>
+                <p class="vendor-step__text">
+                  Llega el día del bazar, te proporcionamos mesa y espacio. Tú traes tus productos y tu energía.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex; align-items:center; justify-content:center;">
+          <div class="cta-section__inner reveal-scale" style="background: linear-gradient(135deg, var(--green-800), var(--green-900)); max-width:400px;">
+            <div class="cta-section__content">
+              <h3 style="color:#fff; margin-bottom: var(--space-sm); font-size: var(--fs-xl);">¿Te interesa?</h3>
+              <p style="color: var(--green-200); margin-bottom: var(--space-lg); font-size: var(--fs-sm);">
+                Escríbenos y participa en el próximo bazar de GreenUp.
+              </p>
+              <a href="contacto.html" class="btn btn--accent">Contáctanos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span class="footer__logo-icon">🌱</span>
+            GreenUp
+          </a>
+          <p class="footer__brand-text">
+            Grupo estudiantil del Tecnológico de Monterrey, Campus Estado de México.
+            Comprometidos con el cambio ambiental, económico y cultural en Villa del Carbón.
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="footer__social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navegación</h4>
+          <a href="index.html" class="footer__link">Inicio</a>
+          <a href="nosotros.html" class="footer__link">Nosotros</a>
+          <a href="voluntariado.html" class="footer__link">Voluntariado</a>
+          <a href="bazares.html" class="footer__link">Bazares</a>
+          <a href="contacto.html" class="footer__link">Contacto</a>
+        </div>
+        <div>
+          <h4 class="footer__heading">Actividades</h4>
+          <a href="voluntariado.html" class="footer__link">Paseos a Villa del Carbón</a>
+          <a href="bazares.html" class="footer__link">Próximos Bazares</a>
+          <a href="voluntariado.html" class="footer__link">Talleres</a>
+          <a href="contacto.html" class="footer__link">Servicio Social</a>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contacto</h4>
+          <a href="mailto:greenup@tec.mx" class="footer__link">greenup@tec.mx</a>
+          <a href="#" class="footer__link">@greenup_tec</a>
+          <a href="#" class="footer__link">Campus EdoMex</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 GreenUp · Tec de Monterrey, Campus Estado de México</p>
+        <p>Hecho con 💚 por estudiantes comprometidos</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/bazares.js"></script>
+</body>
+</html>

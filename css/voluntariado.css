@@ -1,0 +1,242 @@
+/* ============================================
+   GREEN UP — Voluntariado Page Styles
+   ============================================ */
+
+/* ======================
+   TIMELINE (¿Cómo funciona?)
+   ====================== */
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-left: 40px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--green-300), var(--green-700));
+  border-radius: var(--radius-full);
+}
+
+.timeline__step {
+  position: relative;
+  margin-bottom: var(--space-2xl);
+  padding-left: var(--space-xl);
+}
+
+.timeline__step:last-child {
+  margin-bottom: 0;
+}
+
+.timeline__dot {
+  position: absolute;
+  left: -32px;
+  top: 4px;
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, var(--green-400), var(--green-600));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-sm);
+  color: #fff;
+  font-weight: var(--fw-bold);
+  box-shadow: 0 0 0 4px var(--color-bg), 0 0 0 6px var(--green-200);
+}
+
+.timeline__title {
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-xs);
+}
+
+.timeline__text {
+  color: var(--color-text-light);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-relaxed);
+}
+
+/* ======================
+   ACTIVITIES GRID
+   ====================== */
+.activities__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
+}
+
+.activity-card {
+  display: flex;
+  gap: var(--space-lg);
+  background: #fff;
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--neutral-200);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.activity-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--green-200);
+}
+
+.activity-card__icon {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  background: linear-gradient(135deg, var(--green-50), var(--green-100));
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.activity-card__title {
+  font-size: var(--fs-md);
+  margin-bottom: var(--space-xs);
+}
+
+.activity-card__text {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+}
+
+
+/* ======================
+   GALLERY
+   ====================== */
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.gallery__item {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  position: relative;
+}
+
+.gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.gallery__item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery__item:nth-child(1) { grid-row: span 2; aspect-ratio: auto; }
+
+
+/* ======================
+   DATES TABLE
+   ====================== */
+.dates__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.date-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  border: 1px solid var(--neutral-200);
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-start;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.date-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.date-card__calendar {
+  min-width: 60px;
+  text-align: center;
+  background: var(--green-50);
+  border-radius: var(--radius-md);
+  padding: var(--space-sm);
+}
+
+.date-card__month {
+  font-family: var(--font-heading);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  color: var(--green-700);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.date-card__day {
+  font-family: var(--font-heading);
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-black);
+  color: var(--green-800);
+  line-height: 1;
+}
+
+.date-card__title {
+  font-size: var(--fs-md);
+  margin-bottom: var(--space-xs);
+}
+
+.date-card__meta {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+}
+
+.date-card__slots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  color: var(--green-700);
+  background: var(--green-50);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  margin-top: var(--space-sm);
+}
+
+
+/* ======================
+   RESPONSIVE
+   ====================== */
+@media (max-width: 768px) {
+  .activities__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery__item:nth-child(1) {
+    grid-row: span 1;
+  }
+
+  .activity-card {
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery__grid {
+    grid-template-columns: 1fr;
+  }
+}
